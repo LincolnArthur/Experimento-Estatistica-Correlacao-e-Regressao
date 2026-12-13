@@ -1,0 +1,14 @@
+# .class soltos (o Code Runner compila com javac dentro de src/)
+*.class
+
+# cache do Python
+__pycache__/
+
+# Arquivos de trava do LibreOffice/Word ao editar um documento aberto
+.~lock.*#
+
+# configuracoes locais do editor
+.vscode/
+
+# pacote de entrega do e-mail (gerado a partir dos arquivos do repositorio)
+*.zip
